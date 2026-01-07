@@ -57,7 +57,8 @@
         </v-card-text>
       </v-card>
 
-      <v-btn to="/dashboard"
+      <v-btn
+        to="/dashboard"
         class="mb-8"
         color="blue"
         size="large"
